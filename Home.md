@@ -10,7 +10,7 @@ What can _you_ get out of the wiki?
 * learn about the progression of Context
 
 ## Helpful Pages
-[[learn how to start using Context|getting started]]
+[[learn how to start using Context|getting started]] 
 
 [[see archive documentation|documentation portal]]
 
