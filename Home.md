@@ -2,4 +2,4 @@
 
 ## Learn and get to understand the browser
 
-[[get started|learn how to start using Context]]
+[[learn how to start using Context|get started]]
