@@ -1,6 +1,8 @@
 # Welcome to the Context wiki!
 its everything context!
 
+_Last wiki Update: 7/12/26_
+
 ## whats available
 What can _you_ get out of the wiki?
 * Learn and get to understand the browser
